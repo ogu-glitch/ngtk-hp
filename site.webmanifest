@@ -1,0 +1,22 @@
+{
+  "name": "NGTK株式会社",
+  "short_name": "NGTK",
+  "icons": [
+    {
+      "src": "images/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#0d3b5c",
+  "background_color": "#fafbfc",
+  "display": "standalone",
+  "lang": "ja"
+}
